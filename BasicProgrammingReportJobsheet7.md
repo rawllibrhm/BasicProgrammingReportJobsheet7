@@ -1,6 +1,6 @@
 # JOBSHEET 7 - LOOPS 1
 
-![Java](https://img.shields.io/badge/Java-5-orange?logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk&logoColor=white)
 ![Topic](https://img.shields.io/badge/Topic-Loops_1-blue)
 ![Jobsheet](https://img.shields.io/badge/Jobsheet-7-success)
 ![Class](https://img.shields.io/badge/Class-TI__1I-purple)
